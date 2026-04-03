@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+eval_01.txt,{"vendor":...,True,False,0.9,0.9,Missing one key
+eval_02.txt,{"vendor":...,True,False,0.9,0.9,Missing one key
+eval_03.txt,{"vendor":...,True,False,0.9,0.9,Missing one key
+eval_04.txt,{"vendor":...,True,False,0.9,0.9,Missing one key
+eval_05.txt,{"vendor":...,True,False,0.9,0.9,Missing one key
+eval_06.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_07.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_08.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_09.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_10.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_11.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_12.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_13.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_14.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_15.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_16.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_17.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_18.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_19.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
+eval_20.txt,{"vendor":...,True,True,1.0,1.0,Perfect parse
