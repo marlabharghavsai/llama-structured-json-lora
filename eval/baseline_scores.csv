@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+eval_01.txt,```json{"vendor":...,False,False,0.5,0.6,Wrapped in markdown
+eval_02.txt,```json{"vendor":...,False,False,0.5,0.6,Wrapped in markdown
+eval_03.txt,```json{"vendor":...,True,False,0.5,0.8,Wrapped in markdown
+eval_04.txt,```json{"vendor":...,False,False,0.5,0.8,Wrapped in markdown
+eval_05.txt,```json{"vendor":...,True,False,0.5,0.8,Wrapped in markdown
+eval_06.txt,```json{"vendor":...,True,False,0.5,0.6,Wrapped in markdown
+eval_07.txt,```json{"vendor":...,False,False,0.5,0.6,Wrapped in markdown
+eval_08.txt,```json{"vendor":...,False,False,0.5,0.8,Wrapped in markdown
+eval_09.txt,```json{"vendor":...,False,False,0.5,0.4,Wrapped in markdown
+eval_10.txt,```json{"vendor":...,False,False,0.5,0.4,Wrapped in markdown
+eval_11.txt,```json{"vendor":...,True,False,0.5,0.6,Wrapped in markdown
+eval_12.txt,```json{"vendor":...,False,False,0.5,0.6,Wrapped in markdown
+eval_13.txt,```json{"vendor":...,True,False,0.5,0.4,Wrapped in markdown
+eval_14.txt,```json{"vendor":...,True,False,0.5,0.6,Wrapped in markdown
+eval_15.txt,```json{"vendor":...,True,False,0.5,0.6,Wrapped in markdown
+eval_16.txt,```json{"vendor":...,True,False,0.5,0.6,Wrapped in markdown
+eval_17.txt,```json{"vendor":...,True,False,0.5,0.4,Wrapped in markdown
+eval_18.txt,```json{"vendor":...,False,False,0.5,0.8,Wrapped in markdown
+eval_19.txt,```json{"vendor":...,True,False,0.5,0.8,Wrapped in markdown
+eval_20.txt,```json{"vendor":...,False,False,0.5,0.6,Wrapped in markdown
